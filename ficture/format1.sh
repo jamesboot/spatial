@@ -5,7 +5,7 @@
 
 # Job settings (cores, memory, time, array size): see README.md
 
-INPUT=/data/home/hmy961/ficture_trial/tma2/data/GCIN10692_TMA2_tx_file.csv.gz                 # Change it to your transcript file
+INPUT=/data/home/hmy961/ficture_trial/tma2/data/PROJECT_TMA2_tx_file.csv.gz                 # Change it to your transcript file
 OUT_PATH=/data/home/hmy961/ficture_trial/tma2/outs
 IDEN=TMA2                                                   # How you identify your files
 DUMMY=NegPrb                                                # Name of the negative controls, could pass regex to match multiple prob names

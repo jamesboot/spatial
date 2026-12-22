@@ -2,8 +2,8 @@
 # Written by James Boot 17/05/2024
 
 # Set working directory
-setwd('/Volumes/My Shared Files/Home/Documents/projects/GC-IM-10692/')
-analysis.dir <- '/Volumes/My Shared Files/Home/Documents/projects/GC-IM-10692/Aug24_Analysis'
+setwd('/path/to/project/')
+analysis.dir <- '/path/to/project/Aug24_Analysis'
 
 # Create folder for results to go in
 if (!dir.exists(analysis.dir)) {

@@ -2,8 +2,8 @@
 # Written by James Boot 17/05/2024
 
 # Set working directory
-setwd('/data/WHRI-GenomeCentre/shares/Projects/NGS_Projects/NanostringCosMX/Projects/Noorani_Imran/GC-IN-10692/Analysis/')
-analysis.dir <- '/data/WHRI-GenomeCentre/shares/Projects/NGS_Projects/NanostringCosMX/Projects/Noorani_Imran/GC-IN-10692/Analysis/analysis6'
+setwd('/path/to/project/Analysis/')
+analysis.dir <- '/path/to/project/Analysis/analysis6'
 
 # Create folder for results to go in
 if (!dir.exists(analysis.dir)) {

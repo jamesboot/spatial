@@ -16,7 +16,7 @@ module load spaceranger
 # Each line contains multiple pieces of information for each sample separated by a colon
 # First part of the line is the sample name (SAMPLE), then a colon, then the list of fastq directories (FASTQ_DIR) seperated by a comma
 
-INPUT_ARGS=$(sed -n "${SGE_TASK_ID}p" GC-DS-9511-parameters.txt)
+INPUT_ARGS=$(sed -n "${SGE_TASK_ID}p" PROJECT-parameters.txt)
 SAMPLE=$(echo $INPUT_ARGS | cut -d : -f 1)
 FASTQ_DIR=$(echo $INPUT_ARGS | cut -d : -f 2)
 IMAGE_DIR=$(echo $INPUT_ARGS | cut -d : -f 3)

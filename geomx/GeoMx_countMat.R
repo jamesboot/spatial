@@ -1,19 +1,19 @@
 # User edit here:
 
 # Where you want outputs to be saved 
-outdir <- '/data/WHRI-GenomeCentre/shares/Projects/NGS_Projects/NanostringGeoMX/Projects/Fanti_Silvia/GC-SF-10611/Analysis/Run_R_Script_Remote_Test'
+outdir <- '/path/to/project/Analysis/Run_R_Script_Remote_Test'
 
 # Folder containing DCC files output from NGS pipeline
-dccpath <- '/data/WHRI-GenomeCentre/shares/Projects/NGS_Projects/NanostringGeoMX/Projects/Fanti_Silvia/GC-SF-10611/Analysis/NGS_Pipeline_Outs_v2'
+dccpath <- '/path/to/project/Analysis/NGS_Pipeline_Outs_v2'
 
 # Folder containing pkc file
-pkcpath <- '/data/WHRI-GenomeCentre/shares/Projects/NGS_Projects/NanostringGeoMX/Projects/Fanti_Silvia/GC-SF-10611/Analysis/R_Analysis_v2'
+pkcpath <- '/path/to/project/Analysis/R_Analysis_v2'
 
 # SampleAnnotationFile: This file needs to be an xlsx worksheet
 # Needs to be made from the LabWorksheet.txt file downloaded with the config.ini file from machine
 # Delete the top rows of the file so only phenotypic data is left with colnames
 # Call the sheet Template
-SampleAnnotationFile <- '/data/WHRI-GenomeCentre/shares/Projects/NGS_Projects/NanostringGeoMX/Projects/Fanti_Silvia/GC-SF-10611/Analysis/R_Analysis_v2/GC-SF-10611_20230901T1526_LabWorksheetMOD.xlsx'
+SampleAnnotationFile <- '/path/to/project/Analysis/R_Analysis_v2/PROJECT_20230901T1526_LabWorksheetMOD.xlsx'
 
 # Names of the aoi and roi columns in the above spreadsheet
 protColNames <- c("aoi", "roi")

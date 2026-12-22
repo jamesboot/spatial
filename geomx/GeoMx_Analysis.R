@@ -1,4 +1,4 @@
-setwd('/Users/jamesboot/Documents/9.Genome Centre Files/GC-WG-10782/')
+setwd('/path/to/project/')
 
 library(NanoStringNCTools)
 library(GeomxTools)
@@ -22,7 +22,7 @@ library(kableExtra)
 # DCC file made from the NGS pipeline
 # These contain count data and sequencing quality meta data
 DCCFiles <- dir(
-  path = '/Users/jamesboot/Documents/9.Genome Centre Files/GC-WG-10782/NTC_data/GeoMx_NGS_Pipeline_Outs/',
+  path = '/path/to/project/NTC_data/GeoMx_NGS_Pipeline_Outs/',
   pattern = "*.dcc",
   full.names = TRUE,
   recursive = TRUE
@@ -31,7 +31,7 @@ DCCFiles <- dir(
 # PKC file downloaded from nanostring website
 # These contain probe assay meta data - download from web
 PKCFiles <- dir(
-  path = '/Users/jamesboot/Documents/9.Genome Centre Files/GC-WG-10782',
+  path = '/path/to/project',
   pattern = ".pkc",
   full.names = TRUE,
   recursive = TRUE
@@ -41,7 +41,7 @@ PKCFiles <- dir(
 # Needs to be made from the LabWorksheet.txt file downloaded with the config.ini file from machine
 # Delete the top rows of the file so only phenotypic data is left with colnames
 # Call the sheet Template
-SampleAnnotationFile <- 'NTC_data/GC-WG-10782_Negative_Collection_20240409T1335_LabWorksheet.xlsx'
+SampleAnnotationFile <- 'NTC_data/PROJECT_Negative_Collection_20240409T1335_LabWorksheet.xlsx'
 
 # Would you like to investigate the no template control counts?
 NTC <- FALSE
@@ -286,7 +286,7 @@ exprs(target_fullData)[1:5, 1:10]
 
 # Export raw counts (shifted to 1)
 raw_counts <- exprs(target_fullData)
-write.csv(raw_counts, 'GC-WG-10782_Raw_Counts.csv')
+write.csv(raw_counts, 'PROJECT_Raw_Counts.csv')
 
 # Normalise here prior to further filtering
 norm_fullData <- normalize(target_fullData ,
@@ -295,7 +295,7 @@ norm_fullData <- normalize(target_fullData ,
                            toElt = "q_norm")
 
 norm_counts1 <- norm_fullData@assayData[["q_norm"]]
-write.csv(norm_counts1, 'GC-WG-10782_Q3norm_Counts.csv')
+write.csv(norm_counts1, 'PROJECT_Q3norm_Counts.csv')
 
 # LIMIT OF QUANTIFICATION ----
 
@@ -421,7 +421,7 @@ dim(target_fullData)
 
 # Export the filtered raw counts
 write.csv(exprs(target_fullData),
-          'GC-MS-10537_Filtered_Raw_Counts.csv')
+          'PROJECT_Filtered_Raw_Counts.csv')
 
 # DATA NORMALISATION ----
 
@@ -437,4 +437,4 @@ norm_filtData <- normalize(target_fullData ,
 
 # Export the normalised counts
 norm_counts2 <- norm_filtData@assayData[["q_norm"]]
-write.csv(norm_counts2, 'GC-MS-10537_Filtered_Q3Norm_Counts.csv')
+write.csv(norm_counts2, 'PROJECT_Filtered_Q3Norm_Counts.csv')

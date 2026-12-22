@@ -21,10 +21,10 @@ combineTx <- F
 if (combineTx == T) {
   # Make a list of the 2 slide locations to iterate through
   locs <- c(
-    "data/AtoMx_Oct24/RawFiles/GCIN10692_TMA2/AnalysisResults/t8edqe0wnx/",
-    "data/AtoMx_Oct24/RawFiles/GCIN10692_TMA3/AnalysisResults/di3i9kvpg6/"
+    "data/AtoMx_Oct24/RawFiles/PROJECT_TMA2/AnalysisResults/t8edqe0wnx/",
+    "data/AtoMx_Oct24/RawFiles/PROJECT_TMA3/AnalysisResults/di3i9kvpg6/"
   )
-  sample <- c("GCIN10692_TMA2", "GCIN10692_TMA3")
+  sample <- c("PROJECT_TMA2", "PROJECT_TMA3")
   
   # Applying function to combine raw transcripts data from each FOV into one .csv file
   for (x in 1:length(locs)) {
@@ -37,12 +37,12 @@ if (combineTx == T) {
 }
 
 # Define parameters & inputs depending which slide is being analysed
-slideID <- 'GCIN10692_TMA2'
+slideID <- 'PROJECT_TMA2'
 slideNo <- 1
-txCsv <- "data/AtoMx_Oct24/RawFiles/GCIN10692_TMA2/AnalysisResults/t8edqe0wnx/GCIN10692_TMA2_combined_transcripts.csv"
-metaCsv <- "data/AtoMx_Oct24/flatFiles/GCIN10692_TMA2/GCIN10692_TMA2_metadata_file.csv.gz"
-polyCsv <- "data/AtoMx_Oct24/flatFiles/GCIN10692_TMA2/GCIN10692_TMA2-polygons.csv.gz"
-flatFileOuts <- "data/AtoMx_Oct24/sample_dir_formatted/GCIN10692_TMA2/"
+txCsv <- "data/AtoMx_Oct24/RawFiles/PROJECT_TMA2/AnalysisResults/t8edqe0wnx/PROJECT_TMA2_combined_transcripts.csv"
+metaCsv <- "data/AtoMx_Oct24/flatFiles/PROJECT_TMA2/PROJECT_TMA2_metadata_file.csv.gz"
+polyCsv <- "data/AtoMx_Oct24/flatFiles/PROJECT_TMA2/PROJECT_TMA2-polygons.csv.gz"
+flatFileOuts <- "data/AtoMx_Oct24/sample_dir_formatted/PROJECT_TMA2/"
 outDir <- paste0('NoButter_Outs/', slideID)
 
 # Define output directory for plots
@@ -261,5 +261,5 @@ write.csv(GEX_clean_z_stack,
           quote = F,
           row.names = F)
 
-test1 <- read.csv('../../data/AtoMx_Oct24/sample_dir_formatted/GCIN10692_TMA2/GCIN10692_TMA2_exprMat_file.csv')
-test2 <- read.csv('../../data/AtoMx_Oct24/sample_dir_formatted/GCIN10692_TMA2/GCIN10692_TMA2_exprMat_zclean.csv')
+test1 <- read.csv('../../data/AtoMx_Oct24/sample_dir_formatted/PROJECT_TMA2/PROJECT_TMA2_exprMat_file.csv')
+test2 <- read.csv('../../data/AtoMx_Oct24/sample_dir_formatted/PROJECT_TMA2/PROJECT_TMA2_exprMat_zclean.csv')
