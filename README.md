@@ -4,7 +4,7 @@ Scripts for spatial transcriptomics: CosMx, GeoMx, Visium (Space Ranger), CARD, 
 
 ## Running the QMUL scripts
 
-8 scripts here were written for QMUL's HPC (Apocrita), which used the SGE scheduler. Their SGE headers have been removed, and the settings they asked for are in the table below. Module names and `/data/...` paths are still QMUL's, so change those before running.
+The 8 scripts below were written for QMUL's HPC (Apocrita), which used the SGE scheduler. Their SGE headers have been removed, and the settings they asked for are in the table. Module names and `/data/...` paths are still QMUL's, so change those before running.
 
 Some scripts read variables that SGE used to set. Without them they will fail or do the wrong thing, so set the ones listed for that script:
 
