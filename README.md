@@ -1,6 +1,17 @@
 # spatial
 
-Scripts for spatial transcriptomics: CosMx, GeoMx, Visium (Space Ranger), CARD, RCTD, CellChat and FICTURE.
+Example scripts for spatial transcriptomics. Copy one into a project and change the paths at the top.
+
+| Folder | What it covers | Start with |
+|---|---|---|
+| `cosmx/` | CosMx: QC, clustering and cell types, in R or squidpy | its README, then `CosMx_QC.R` or `squidpy.ipynb` |
+| `geomx/` | GeoMx: FASTQ to counts, then normalisation and analysis | its README |
+| `spaceranger/` | Visium: Space Ranger jobs | `spaceranger_count_single.sh` |
+| `card/`, `rctd/` | Visium: cell type deconvolution. RCTD uses the output of CARD | `CARD.R` |
+| `cellchat/` | Visium: cell communication with a CellPhoneDB-based database | `cellChatDB.R`, then `cellChat.R` |
+| `ficture/` | CosMx: FICTURE factor analysis | `format1.sh`, then `ficture1.sh` |
+
+Clear notebook outputs before committing, to keep this repo small.
 
 ## Running the QMUL scripts
 

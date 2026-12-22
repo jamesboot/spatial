@@ -26,11 +26,11 @@
 ### GeoMx_Analysis.R
 - R script written by James Boot for analysis of GeoMx DCC files. 
 - This script will generate or perform, QA/QC, filtering, raw count matrices, normalised count matrices. 
-- PKC file needed for this script. See PKC files in this repository.
+- PKC file needed for this script. It is not in this repository; download it from the manufacturer.
 - This script is designed to run in an interative R session in R studio. Do not run on Apocrita.
 
-### GeoMx_Manuals
-- Folder contains various manuals from Nanostring for DSP operation and data analysis.
+### Manuals
+- Not kept here. Get the current GeoMx manuals from the manufacturer.
 
 ### Hsa_WTA_v1.0.pkc
 - Human whole transcriptome PKC file needed for analysis with GeoMx_Analysis.R script.
