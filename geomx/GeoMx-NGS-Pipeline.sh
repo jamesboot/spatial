@@ -2,16 +2,7 @@
 
 #!/bin/bash
 
-##### Set queue options
-#$ -M j.boot@qmul.ac.uk					# Email address
-#$ -m bes											# Send email
-#$ -cwd
-#$ -pe smp 4										# Cores
-#$ -l h_vmem=32G								# Memory
-#$ -l h_rt=240:00:00							# Running time
-#$ -N GeoMxNGSPipeline					# Rename this
-#$ -j y
-#####
+# Job settings (cores, memory, time, array size): see README.md
 
 CONFIG=/data/WHRI-GenomeCentre/shares/Projects/NGS_Projects/NanostringGeoMX/Projects/Martin-Gutierrez-Lucia/GC-LM-10326/Analysis/GeoMx_NGS_Pipeline_Outs/GC-LM-10326_20230606T1621_GNP_config.ini
 OUT=/data/WHRI-GenomeCentre/shares/Projects/NGS_Projects/NanostringGeoMX/Projects/Martin-Gutierrez-Lucia/GC-LM-10326/Analysis/GeoMx_NGS_Pipeline_Outs

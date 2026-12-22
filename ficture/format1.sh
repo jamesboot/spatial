@@ -3,16 +3,7 @@
 # Author: James Boot, Date: 01/07/2024
 # Script for formatting of CosMx data prior to running FICTURE
 
-#####
-#$ -M j.boot@qmul.ac.uk                # Change to your email address 
-#$ -m bes
-#$ -cwd
-#$ -pe smp 1
-#$ -l h_vmem=8G  
-#$ -j y
-#$ -l h_rt=240:00:00
-#$ -N ficture_format1              # Change the name of the job accordingly
-#####
+# Job settings (cores, memory, time, array size): see README.md
 
 INPUT=/data/home/hmy961/ficture_trial/tma2/data/GCIN10692_TMA2_tx_file.csv.gz                 # Change it to your transcript file
 OUT_PATH=/data/home/hmy961/ficture_trial/tma2/outs

@@ -4,16 +4,7 @@
 # Script for running FICTURE on CosMx pre-processed data
 # Run format1.sh before this script
 
-#####
-#$ -M j.boot@qmul.ac.uk
-#$ -m bes
-#$ -cwd
-#$ -pe smp 4
-#$ -l h_vmem=8G  
-#$ -j y
-#$ -l h_rt=240:00:00
-#$ -N fictureRun
-#####
+# Job settings (cores, memory, time, array size): see README.md
 
 # Load Python module
 module load python/3.11.6

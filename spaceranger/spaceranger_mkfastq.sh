@@ -2,16 +2,7 @@
 
 ## Running Spaceranger mkfastq to demultiplex raw sequence data (.bcl) into fastq files for downstream analysis. 
 
-##### Set queue options
-#$ -M j.boot@qmul.ac.uk
-#$ -m bes
-#$ -cwd
-#$ -pe smp 4
-#$ -l h_rt=40:0:0
-#$ -l h_vmem=10G
-#$ -N spaceranger_mkfastq
-#$ -j y
-#####
+# Job settings (cores, memory, time, array size): see README.md
 
 ### load the module ## 
 module load spaceranger
