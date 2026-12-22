@@ -3,16 +3,7 @@
 
 #!/bin/bash
 
-##### Set queue options
-#$ -M j.boot@qmul.ac.uk					# Email address
-#$ -m bes											# Send email
-#$ -cwd
-#$ -pe smp 1										# Cores
-#$ -l h_vmem=1G								# Memory
-#$ -l h_rt=1:00:00							# Running time
-#$ -N Rename_FastQ					# Rename this
-#$ -j y
-#####
+# Job settings (cores, memory, time, array size): see README.md
 
 # For R1s
 for FILE in *_R1_001.fastq.gz; do

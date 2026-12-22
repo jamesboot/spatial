@@ -2,16 +2,7 @@
 
 #### SECTION 1 - Set queue options
 
-#$ -N spaceranger-count           # Name the job
-#$ -M j.boot@qmul.ac.uk           # Add your email
-#$ -m bes                         # Request email notifications
-#$ -cwd                           # Set to current working directory
-#$ -j y                           # Join standard error / log stream
-#$ -pe smp 16                     # Request 16 cores
-#$ -l h_vmem=8G                   # Request 8G RAM
-#$ -l h_rt=48:00:00               # Request 48 hours run time - each sample takes anywhere from 4-11 hours to run depending on size (6-7 seems average)
-#$ -t 1-4                         # Set -t to number of array tasks to run - change this based on number of samples
-#$ -l highmem					  # Join high memory queue
+# Job settings (cores, memory, time, array size): see README.md
 
 
 

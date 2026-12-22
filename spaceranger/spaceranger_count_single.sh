@@ -2,16 +2,7 @@
 
 ## Running spaceranger for count analysis
 
-#### Set queue options
-#$ -M e.wozniak@qmul.ac.uk			# Add your email address
-#$ -m bes					# Request email notifications
-#$ -cwd						# Set to current working directory
-#$ -pe smp 4					# Request xx cores
-#$ -l h_rt=24:0:0				# Request xx running time
-#$ -l h_vmem=8G					# Request xx memory
-#$ -N count-AB-9124				# Name the job
-#$ -j y						# Join the standard error/output stream
-####
+# Job settings (cores, memory, time, array size): see README.md
 
 ## load the module
 module load spaceranger
